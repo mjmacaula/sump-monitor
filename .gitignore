@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Sump simulator: local calibration and settings
+simulator/settings.json
